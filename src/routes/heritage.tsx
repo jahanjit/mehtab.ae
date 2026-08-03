@@ -2,8 +2,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Reveal } from "../components/reveal";
 import archival from "../assets/archival-market.jpg";
 import hands from "../assets/heritage-hands.jpg";
-import ssjPortrait from "../assets/ssj-portrait.png.asset.json";
 import { SITE_URL, absoluteUrl } from "../lib/site";
+
+const ssjPortrait = "/assets/ssj-portrait.png";
 
 export const Route = createFileRoute("/heritage")({
   head: () => {
@@ -101,7 +102,7 @@ function HeritagePage() {
           <p className="label-tracked text-muted-foreground">The Founding</p>
           <div className="mt-10 overflow-hidden">
             <img
-              src={ssjPortrait.url}
+              src={ssjPortrait}
               alt="Illustrated portrait of Sardar Mehtab Singh Kochar, founder of Al Mehtab"
               width={1000}
               height={1000}

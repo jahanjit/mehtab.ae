@@ -12,7 +12,7 @@ const CONTACT = {
   hours: {
     sundayToThursday: "09:00 — 17:00 GST",
     saturday: "10:00 — 14:00 GST",
-    friday: "open",
+    friday: "Closed",
   },
   notes: "Visits are by appointment. Please write ahead and the concierge will arrange accordingly.",
 };

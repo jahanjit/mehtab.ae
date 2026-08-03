@@ -1,4 +1,4 @@
-export const SITE_URL = "https://almehtab-draft1.lovable.app";
+export const SITE_URL = "https://almehtabae.netlify.app";
 
 /** Turns a bundled/relative asset path into an absolute URL for social crawlers. */
 export const absoluteUrl = (path: string) =>

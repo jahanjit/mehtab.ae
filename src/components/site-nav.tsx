@@ -1,6 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import logoAsset from "@/assets/ssj-logo.png.asset.json";
 
 export function SiteNav() {
   const [open, setOpen] = useState(false);
@@ -69,12 +68,18 @@ export function SiteNav() {
           <span className={`block h-px w-5 bg-ink transition-transform ${open ? "-translate-y-[6px] -rotate-45" : ""}`} />
         </button>
 
-        <Link to="/" className="absolute left-1/2 -translate-x-1/2" aria-label="SSJ — Home">
+        <Link
+          to="/"
+          className="absolute left-1/2 -translate-x-1/2 flex items-center justify-center"
+          aria-label="Al Mehtab — Home"
+        >
           <img
-            src={logoAsset.url}
-            alt="SSJ — Since 1927"
-            className={`w-auto transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-              scrolled ? "h-10 md:h-11" : "h-14 md:h-16"
+            src="/assets/ssj-logo.png"
+            alt="Al Mehtab, established 1927"
+            width={1874}
+            height={1058}
+            className={`w-auto object-contain transition-[height] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+              scrolled ? "h-10 md:h-12" : "h-12 md:h-16"
             }`}
           />
         </Link>

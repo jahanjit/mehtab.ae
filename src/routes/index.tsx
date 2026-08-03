@@ -2,20 +2,22 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Reveal } from "../components/reveal";
 import { AnimatedNumber } from "../components/animated-number";
-import heroImage from "../assets/homepage-hero.jpg.asset.json";
-import archivalMarket from "../assets/old-deira-souq-1927.jpg.asset.json";
 import pistachios from "../assets/pistachios-akbari.jpg";
 import figs from "../assets/figs-dried.jpg";
 import almonds from "../assets/almonds-mamra.jpg";
 import saffron from "../assets/saffron-sargol.jpg";
 import { SITE_URL, absoluteUrl } from "../lib/site";
 
+const heroImage = "/assets/homepage-hero.jpg";
+const archivalMarket = "/assets/old-deira-souq-1927.jpg";
+const brandLogo = "/assets/ssj-logo.png";
+
 export const Route = createFileRoute("/")({
   head: () => {
     const title = "Al Mehtab — Nuts, Dried Fruits & Spices Supplier in Dubai";
     const description =
       "Al Mehtab is a Dubai trading house established in 1927, supplying single-origin pistachios, almonds, cashews, saffron, dates, figs and spices to trade partners worldwide.";
-    const image = absoluteUrl(heroImage.url);
+    const image = absoluteUrl(heroImage);
     return {
       meta: [
         { title },
@@ -35,7 +37,7 @@ export const Route = createFileRoute("/")({
             "@type": "Organization",
             name: "Al Mehtab Trading",
             url: `${SITE_URL}/`,
-            logo: image,
+            logo: absoluteUrl(brandLogo),
             foundingDate: "1927",
             description,
             address: {
@@ -95,7 +97,7 @@ function HomePage() {
       <section className="relative min-h-screen flex flex-col justify-end overflow-hidden">
         <div className="absolute inset-0 overflow-hidden brightness-[1.04] saturate-[1.14] contrast-[1.1]">
           <img
-            src={heroImage.url}
+            src={heroImage}
             alt="Brass and ceramic bowls of dried figs, pistachios, saffron threads, almonds and cumin seeds arranged on linen"
             width={1920}
             height={1080}
@@ -217,7 +219,7 @@ function HomePage() {
         <Reveal className="order-2 md:order-1">
           <div className="aspect-[4/5] overflow-hidden">
             <img
-              src={archivalMarket.url}
+              src={archivalMarket}
               alt="Archival photograph of traders weighing dates and nuts at an old souq in Deira, Dubai, c. 1927"
               width={1134}
               height={1417}
